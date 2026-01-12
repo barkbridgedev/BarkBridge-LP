@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>BarkBridge</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">BarkBridge</div>
+        <ul class="nav-links">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">Coming Soon to iOS and Android</div>
+                <h1>Turn every walk into an adventure</h1>
+                <p>Track your walks, complete missions, and earn rewards. The social
+                    app that rewards you for exploring with your best friend.
+                </p>
+                <form class="waitlist-form" onsubmit="event.preventDefault(); 
+                alert('Thanks for joining the waitlist')"><input type="email" 
+                placeholder="Enter your email address" required>
+                <button type="submit">Join the waitlist</button>
+                </form>
+                <p class="sub-text">Join 500+ others waiting for launch.</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/images/logo_circular_256.png" alt="BarkBridge Logo">
+            </div>
+    </header>
+
+    <section id="features" class="features-section">
+        <h2>More than just a walk</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Interactive Map</h3>
+                <p>See your friends' avatars on the map in real-time. Find new walking buddies
+                    and see who is at the park.
+            </div>
+            <div class="feature-card">
+                <h3>Daily and Weekly Missions</h3>
+                <p>Complete challeges to earn points. Use your points to drip out you and your
+                    pets avatar with awesome cosmetics.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Earn Rewards</h3>
+                <p>Redeem points for digital swag now, and real-world discounts on pet food
+                    and toys coming soon.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <h4>Is my location always visible?</h4>
+            <p>Privacy comes first. You choose when to go <strong>Ghost Mode</strong> and 
+                who can see your location.
+            </p>
+        </div>
+        <div class="faq-item">
+            <h4>What animals are supported?</h4>
+            <p>Dogs and cats are the only selectable pets for now, but we are open
+                to adding more in the future!
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 BarkBridge. All Rights Reserved</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
